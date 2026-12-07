@@ -925,3 +925,29 @@ ul {
         transition-duration: 0.01ms !important;
     }
 }
+.timeline-gpa {
+    display: inline-block;
+    margin: 8px 0 12px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    background: rgba(99, 102, 241, 0.12);
+    color: #6366f1;
+}
+
+.timeline-gpa {
+    display: inline-block;
+    margin: 8px 0 12px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    background: rgba(99, 102, 241, 0.12);
+    color: #6366f1;
+}
+
+.timeline-gpa strong {
+    font-weight: 700;
+}
+
